@@ -31,6 +31,12 @@ docker run -d -p 8000:80 --name my-webserver nginx
 
 ### Deep Dive into Ports:
 
+
+* Basically we have two types of port.
+    1. **System port** or local host/port eg.8000 or 3000.
+    2. **Container port** Nginx default port is 80.
+
+
 1. **System/Host Port (8000):** This is the port on your computer. You would type `localhost:8000` in your browser.
 2. **Container Port (80):** This is the port inside the Docker container where Nginx is doing the listings.
 
@@ -54,28 +60,6 @@ If you don't already have an 'Nginx' image on your computer, Docker will automat
 
 ---
 
-* Basically we have two types of port.
-    1. **System port** or local host/port eg.8000 or 3000.
-    2. **Container port** Nginx default port is 80.
-
-
-
----
-
-## Command Breakdown (Asaan Urdu/Hindi)
-
-| Command/Flag | Meaning (Short/Long) | Description |
-| --- | --- | --- |
-| `docker` | **The Engine** | this command activaes docker software. |
-| `run` | **The Action** | It tells to Docker create a new container and start it. |
-| `-d` | `--detach` | it means "Run in Background". so terminal will remain free. |
-| `-p` | `--publish` | It connects port. This is the format for connecting `Host:Container`. |
-| `--name` | `--name` | A unique name for your container (e.g., `webserver`). |
-| `nginx` | **Image Name** | The software/image you want to run. |
-
-### Deep Dive into Ports:
-
-1. **System/Host Port (8000):** This is the port on your computer. You would type `localhost:8000` in your browser.
-2. **Container Port (80):** This is the port inside the Docker container where Nginx is doing the listings.
+## Keep practicing keep learning!
 
 ---
